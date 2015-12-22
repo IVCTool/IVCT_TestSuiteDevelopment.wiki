@@ -76,15 +76,15 @@ The `updateObjectAttributes` call will send a country name in the Country.Name a
 
 This method will return the interaction class handle for a given interaction class name. This handle is required whenever the interaction class is used in an HLA call.
 
-### getParameterHandle
+### GetParameterHandle
 
 This method will return a parameter handle for a interaction class handle and parameter name. This handle is required whenever the parameter is used in an HLA call.
 
-### getObjectClassHandle
+### GetObjectClassHandle
 
 This method will return the object class handle for a given object class name. This handle is required whenever the object class is used in an HLA call.
 
-### getAttributeHandle
+### GetAttributeHandle
 
 This method will return a attribute handle for a object class handle and attribute name. This handle is required whenever the attribute is used in an HLA call.
 
