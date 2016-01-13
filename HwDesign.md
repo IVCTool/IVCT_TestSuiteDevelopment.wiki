@@ -104,3 +104,34 @@ The federate also listens for interactions and upon receiving a Communication.Me
 
 The federate name of the SUT is known from the Conformance Statement and thus an exact message content can be expected and may be tested.
 
+## Start Dialog
+
+When HelloWorld is started, the program will ask for some parameters from the user. These parameters will either change the address required to find the RTI or the parameters that affect the country name, starting population or number of cycles.
+
+`Enter the CRC address, such as`
+
+`'localhost', 'localhost:8989', '192.168.1.62'`
+
+`or when using Pitch Booster on the form`
+
+`<CRC name>@<booster address>:<booster port>`
+
+`such as 'MyCRCname@192.168.1.70:8688'`
+
+`[localhost]` 
+
+The user has to provide the address information to locate the RTI. The default value of `localhost` will used when no other value is entered.
+
+`Enter your country:`
+
+The name of the country the HelloWorld application represents will be entered now. There is no default for country name.
+
+`Enter starting population [100]:`
+
+The desired starting population will be entered now. The default value of `100` will used when no other value is entered.
+
+`Enter number of cycles [1000]:`
+
+The desired number of cycles required is entered now. The default value of `1000` will used when no other value is entered.
+
+The program will terminate itself when the number of cycles has been reached.
