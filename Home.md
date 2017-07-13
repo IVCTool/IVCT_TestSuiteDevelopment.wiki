@@ -2,3 +2,5 @@ Welcome to the TS_HelloWorld Tutorial!
 
 * [[HelloWorld Federation Design|HwDesign]]
 * [[The first test case|TC00001]]
+
+The general test case design guidance can be found in https://github.com/MSG134/IVCT_Framework/wiki/TcDevelGuide
