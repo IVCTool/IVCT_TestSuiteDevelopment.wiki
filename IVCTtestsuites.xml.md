@@ -1,0 +1,29 @@
+<ivctConfig>
+  <testSuites>
+    <testSuite>
+      <name>TS_HelloWorld</name>
+      <packageName>de.fraunhofer.iosb.tc_helloworld</packageName>
+      <tsRunFolder>TS_HelloWorld\\TS_HelloWorld\\bin</tsRunFolder>
+    </testSuite>
+    <testSuite>
+      <name>TS_CS_Verification</name>
+      <packageName>nato.ivct.etc.fr.tc_cs_verification</packageName>
+      <tsRunFolder>TS_CS_Verification\\TS_CS_Verification\\bin</tsRunFolder>
+    </testSuite>
+    <testSuite>
+      <name>TS_HLA_Declaration</name>
+      <packageName>nato.ivct.etc.fr.tc_hla_declaration</packageName>
+      <tsRunFolder>TS_HLA_Declaration\\TS_HLA_Declaration\\bin</tsRunFolder>
+    </testSuite>
+    <testSuite>
+      <name>TS_HLA_Object</name>
+      <packageName>nato.ivct.etc.fr.tc_hla_object</packageName>
+      <tsRunFolder>TS_HLA_Object\\TS_HLA_Object\\bin</tsRunFolder>
+    </testSuite>
+    <testSuite>
+      <name>TS_HLA_Services</name>
+      <packageName>nato.ivct.etc.fr.tc_hla_services</packageName>
+      <tsRunFolder>TS_HLA_Services\\TS_HLA_Services\\bin</tsRunFolder>
+    </testSuite>
+  </testSuites>
+</ivctConfig>
