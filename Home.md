@@ -1,8 +1,4 @@
-Welcome to the TS_HelloWorld Tutorial!
+# NOTE
 
-* [[Testsuite Development and Best Practices for IVCT Usage]]
-* [[HelloWorld Federation Design]]
-* [[The first test case|Test Case Example]]
-* [[More Information]] and considerations for future testing methods
+The wiki pages have been moved into the repository. See [Home.adoc](https://github.com/IVCTool/TS_HelloWorld/blob/development/docs/src/Home.adoc)
 
-The general test case design guidance can be found in the IVCT_Framework wiki (https://github.com/MSG134/IVCT_Framework/wiki/TcDevelGuide).
